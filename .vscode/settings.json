@@ -1,3 +1,37 @@
 {
+    
+
+
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": [
+                    "entity.name.tag.html",
+                    "entity.name.tag.structure.any.html",
+                    "entity.name.tag.block.any.html",
+                    "entity.name.tag.inline.any.html"
+                ],
+                "settings": {
+                    "foreground": "#00FF00"
+                }
+            },
+            {
+                "name": "HTML Attributes(class, id, src, alt)",
+                "scope": [
+                    "entity.other.attribute-name.HTML",
+                    "entity.other.attribute-name",
+                    "meta.attribute.html",
+                    "string.quoted.double.html",
+                    "string.quoted.single.html",
+                    "string.unquoted.html",
+                    "punctuation.definition.string.begin.html",
+                    "punctuation.definition.string.end.html"
+                ],
+                "settings": {
+                    "foreground": "#4fc1ff"
+                }
+            }
+        ]
+    },
     "liveServer.settings.port": 5501
 }

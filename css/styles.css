@@ -437,7 +437,7 @@ main {
     margin-top: 8px;
 }
 
-
+    
 
 section {
     scroll-margin-top: 90px;
@@ -465,14 +465,11 @@ section {
     max-width: 1200px;
     margin: 0 auto;
     padding: 100px 40px;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 100px 40px;
     opacity: 0;
     transform: translateX(60px);
     transition:
         opacity 0.8s ease,
-        transform 0.8s ease;
+        transform 2s ease;
 }
 
 
@@ -633,6 +630,7 @@ section {
     justify-self: center;
     padding: 5px;
     width: 100%;
+    
 }
 
 .my-journey h3 {
@@ -737,9 +735,6 @@ section {
 
 
 .skills-section {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 100px 40px;
     max-width: 1200px;
     margin: 0 auto;
     padding: 100px 40px;
@@ -918,6 +913,7 @@ section {
     place-items: left;
     grid-template-columns:
         repeat(3, 1fr);
+
 
 }
 
@@ -1490,6 +1486,11 @@ footer {
         margin: 0 auto;
     }
 
+    .dev-span{
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 5%;
+    }
     .development-section h4 {
         text-align: center;
     }
@@ -1658,7 +1659,7 @@ footer {
     .menu-items li a {
         display: block;
         border-bottom: #508aee;
-        font-size: 11px;
+        font-size: 13px;
         font-weight: 400;
         width: 100%;
     }
@@ -1809,3 +1810,16 @@ footer {
         text-align: center;
     }
 }
+
+@media(max-width:360px){
+    .primary-btn,
+    .secondary-btn{
+            width: 90%;
+    }
+    .hero-content{
+        max-width: 600px;
+    }
+    h
+}
+
+

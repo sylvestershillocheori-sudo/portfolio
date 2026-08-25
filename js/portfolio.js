@@ -1,3 +1,5 @@
+prompt("Hi! how are you?")
+
 
 // ================= MOBILE MENU =================
 
